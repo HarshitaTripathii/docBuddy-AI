@@ -1,0 +1,9 @@
+FastAPI is a Python web framework used to build APIs quickly.
+
+Retrieval-Augmented Generation, or RAG, first retrieves relevant information and then uses an LLM to answer the question.
+
+FAISS is a vector search library that helps find the most similar documents using embeddings.
+
+Embeddings convert text into numbers so similar text can be matched easily.
+
+LangGraph is useful for workflows that need validation, branching, and retry logic.
